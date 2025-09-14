@@ -1,0 +1,125 @@
+/*Reseteamos margenes y paddings*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*En adelante los estilos generales*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image-container { /*Selecciona la clase image-container*/
+    display: flex;  /*Modifica mas adelante la imagen*/
+}
+
+.image-container img{ /*Selecciona la clase image-container*/
+    width:100%;      
+}
+
+/*En adelante los estilos del header*/
+header  {
+    background-color: rgb(1, 39, 44);
+    padding: 10px 50px;
+} 
+
+#logo{
+    width: 50px;   
+}
+
+#logo img {
+    border-radius: 100%;
+    border: 2px solid rgb(202, 255, 239)
+}
+
+/*De aqui en adelatne los estilos del header*/
+#hero {
+    position: relative;
+}
+
+
+#hero #network img{
+    display: inline-block;
+    width: 100%;
+    opacity: 0.85;
+}
+
+#hero .informacion-contenedor {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -50;
+    display:flex;
+    width: 100%;
+    color: rgb(255, 255, 255);
+    padding: 0 50px;
+    font-weight: bold;
+    backdrop-filter: blur(2px);
+    /*border-width: 0px;*/
+}
+
+ #hero .informacion-contenedor #foto img{
+        width: 70%;
+        border-radius: 100%;
+
+ }
+
+ #hero .informacion-contenedor .informacion{
+        margin-left: -40px;
+        font-weight: bold;
+        width: calc(100% - 200px);
+ }
+
+ #hero .informacion-contenedor .informacion span{
+    color: rgb(0, 161, 182);
+
+}
+ 
+/*Estilos del main*/
+
+main {
+    padding: 100px;
+}
+
+main .social-icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    list-style: none;
+
+}
+
+main .social-icons li {
+    margin-left: 16px;
+    
+}
+
+main .social-icons .social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(1, 39, 44);
+    padding: 8px;
+    /*margin-left: 16px;*/
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+}
+
+main .social-icons #linkedin {
+    background: #0077b0;
+}
+
+main .social-icons #GitHub {
+    background: #23272b;
+}
+
+main .social-icons #twitter {
+    background: #1da1f2;
+}
+
+main .social-icons #youtube {
+    background: #f70000;
+}
